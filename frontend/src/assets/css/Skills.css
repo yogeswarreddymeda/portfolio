@@ -1,0 +1,26 @@
+.services-marquee { overflow: hidden; white-space: nowrap; border-block: 1px solid #303030; padding: .85rem 0; }
+.services-track { display: inline-flex; align-items: baseline; gap: 1.2rem; font: 400 clamp(3rem, 8vw, 7rem)/.9 var(--display); text-transform: uppercase; will-change: transform; animation: skills-marquee 22s linear infinite; }
+.services-track i { color: var(--orange); font-style: normal; }
+.services-outline { color: transparent; -webkit-text-stroke: 1px #777; }
+@keyframes skills-marquee { to { transform: translateX(-50%); } }
+.rows { display: grid; gap: .75rem; margin-top: 2rem; }
+.service-row { display: block; width: 100%; padding: .5rem 1.2rem; border: 1px solid #353535; border-radius: 999px; background: #090909; color: #fafafa; text-align: left; cursor: pointer; font: inherit; transition: background-color .35s, color .35s, border-color .35s; }
+.service-row-heading { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; min-height: 4.5rem; }
+.service-number, .service-plus { display: none; }
+.row-title { color: #c9c9c9; font: 400 clamp(1.4rem, 3.4vw, 2.9rem)/1 var(--display); text-transform: uppercase; transition: color .3s; }
+.row-description { display: block; max-height: 0; overflow: hidden; margin-left: 0; color: #4d4d4d; font-size: .85rem; transition: max-height .4s, padding .4s, color .3s; }
+.service-row.scroll-active, .service-row.open { border-color: var(--orange); background: var(--orange); color: #000; }
+.service-row.scroll-active .service-number, .service-row.open .service-number,
+.service-row.scroll-active .row-title, .service-row.open .row-title,
+.service-row.scroll-active .service-plus, .service-row.open .service-plus { color: #000; }
+.service-row.scroll-active .row-description, .service-row.open .row-description { max-height: 8rem; padding: 0 0 .75rem; color: #262626; }
+
+@media (prefers-reduced-motion: reduce) {
+  .services-track { animation: none; }
+}
+
+@media (max-width: 600px) {
+  .service-row { padding: .35rem .8rem; }
+  .service-row-heading { min-height: 3.7rem; }
+  .row-description { font-size: .75rem; }
+}

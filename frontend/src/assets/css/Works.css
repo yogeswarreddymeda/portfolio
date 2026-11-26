@@ -1,0 +1,33 @@
+.works-section { position: relative; padding: 0; }
+.works-pin { height: 100svh; min-height: 620px; overflow: hidden; background: var(--bg); }
+.works-stage { position: relative; width: 100%; max-width: 1440px; height: 100%; margin: 0 auto; overflow: hidden; }
+.works-title { position: absolute; z-index: 0; top: 50%; left: 50%; width: 100%; margin: 0; transform: translate(-50%, -50%); text-align: center; font-size: clamp(10rem, 33vw, 34rem); line-height: .78; white-space: nowrap; pointer-events: none; }
+.project-card { position: absolute; z-index: 1; display: flex; flex-direction: column; width: min(34vw, 480px); max-height: 68svh; overflow: hidden; border-radius: .1rem; background: #fafafa; box-shadow: 0 1.2rem 3rem rgb(12 12 12 / 18%); }
+.project-card-1 { top: 16%; left: 5%; }
+.project-card-2 { top: 39%; right: 5%; }
+.project-card-3 { top: 22%; left: 8%; }
+.project-card-4 { top: 36%; right: 8%; }
+.thumb { aspect-ratio: 1.65 / 1; display: grid; place-items: center; padding: 1rem; color: #fff; font: 400 2.2rem var(--display); text-align: center; text-transform: uppercase; }
+.t1 { background: linear-gradient(135deg, #111114, #3b3b46); }
+.t2 { background: linear-gradient(135deg, #0a3d62, #1e90ff); }
+.t3 { background: linear-gradient(135deg, #7a2300, var(--orange)); }
+.t4 { background: linear-gradient(135deg, #1d3a00, #6a9a00); }
+.card-head { padding: .65rem .8rem .55rem; background: #fafafa; }
+.card h3 { margin: 0 0 .35rem; font-size: .82rem; line-height: 1.3; text-transform: uppercase; letter-spacing: .02em; }
+.card-body { padding: .65rem .8rem .75rem; background: #fafafa; }
+.card p { margin: .2rem 0 .45rem; color: var(--mute); font-size: .76rem; line-height: 1.45; }
+.card p.go { margin-bottom: 0; font-weight: 700; text-decoration: underline; }
+.tags { display: flex; gap: .4rem; flex-wrap: wrap; }
+.tags span { border: 1px solid var(--line); border-radius: 2rem; padding: .05rem .5rem; font-size: .65rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+@media (max-width: 760px) {
+  .works-pin { min-height: 540px; }
+  .works-title { font-size: clamp(6rem, 34vw, 12rem); }
+  .project-card { top: auto !important; right: auto !important; bottom: auto !important; left: 8% !important; width: 84%; max-height: 72svh; }
+  .project-card-1 { top: 17% !important; }
+  .project-card-2 { top: 22% !important; }
+  .project-card-3 { top: 27% !important; }
+  .project-card-4 { top: 32% !important; }
+  .card-body { padding: .65rem .75rem; }
+}

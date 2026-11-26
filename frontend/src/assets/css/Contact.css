@@ -1,0 +1,15 @@
+.contact-section { border-top: 1px solid #2c2c2c; }
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.contact h2 { font: 400 clamp(2.6rem, 8vw, 6rem)/1 var(--display); text-transform: uppercase; margin: 0 0 1.5rem; }
+.contact-link { color: var(--lime); font-weight: 600; display: block; }
+.contact label { display: block; margin-bottom: 1.1rem; font-size: .85rem; color: var(--mute); }
+.contact input, .contact textarea { display: block; width: 100%; background: transparent; border: 0; border-bottom: 1px solid #444; color: #fff; font: inherit; padding: .5rem 0; margin-top: .2rem; }
+.contact textarea { min-height: 7rem; resize: vertical; }
+.send { width: 100%; padding: .9rem; border-color: var(--lime); background: transparent; color: var(--lime); }
+.send:hover:not(:disabled) { background: var(--lime); color: #000; }
+.send:disabled { opacity: .65; cursor: wait; }
+.form-status { min-height: 1.5rem; margin: .65rem 0 0; color: var(--lime); font-size: .9rem; }
+
+@media (max-width: 760px) {
+  .contact { grid-template-columns: 1fr; }
+}

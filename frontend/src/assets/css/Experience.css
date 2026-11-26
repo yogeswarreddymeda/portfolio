@@ -1,0 +1,14 @@
+.tbl { margin-top: 2.5rem; }
+.tr { display: grid; grid-template-columns: 7rem minmax(12rem, 1fr) minmax(16rem, 1.4fr); gap: 1rem; align-items: baseline; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+.tr-year { color: var(--mute); font-size: .82rem; }
+.tr-name { font-weight: 600; }
+.tr-category { color: var(--mute); }
+.tr-year { text-align: right; }
+.chips { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 2rem; }
+.chips span { background: var(--card); border-radius: .4rem; padding: .7rem 1.2rem; font-weight: 800; }
+
+@media (max-width: 760px) {
+  .tr { grid-template-columns: 2.3rem minmax(0, 1fr) 4.5rem; gap: .45rem; }
+  .tr-category { grid-column: 2 / 4; font-size: .85rem; }
+  .tr-year { grid-column: 3; grid-row: 1; }
+}
